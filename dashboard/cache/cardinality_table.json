@@ -1,0 +1,132 @@
+[
+  {
+    "column": "C3",
+    "approx_cardinality": 10109504,
+    "strategy": "HIGH_CARD"
+  },
+  {
+    "column": "C12",
+    "approx_cardinality": 8365982,
+    "strategy": "HIGH_CARD"
+  },
+  {
+    "column": "C21",
+    "approx_cardinality": 6449535,
+    "strategy": "HIGH_CARD"
+  },
+  {
+    "column": "C16",
+    "approx_cardinality": 5436217,
+    "strategy": "HIGH_CARD"
+  },
+  {
+    "column": "C4",
+    "approx_cardinality": 2239607,
+    "strategy": "HIGH_CARD"
+  },
+  {
+    "column": "C24",
+    "approx_cardinality": 281672,
+    "strategy": "HIGH_CARD"
+  },
+  {
+    "column": "C26",
+    "approx_cardinality": 148093,
+    "strategy": "HIGH_CARD"
+  },
+  {
+    "column": "C10",
+    "approx_cardinality": 95718,
+    "strategy": "MED_CARD"
+  },
+  {
+    "column": "C15",
+    "approx_cardinality": 15286,
+    "strategy": "MED_CARD"
+  },
+  {
+    "column": "C7",
+    "approx_cardinality": 12507,
+    "strategy": "MED_CARD"
+  },
+  {
+    "column": "C11",
+    "approx_cardinality": 5855,
+    "strategy": "MED_CARD"
+  },
+  {
+    "column": "C18",
+    "approx_cardinality": 5475,
+    "strategy": "MED_CARD"
+  },
+  {
+    "column": "C13",
+    "approx_cardinality": 3392,
+    "strategy": "MED_CARD"
+  },
+  {
+    "column": "C19",
+    "approx_cardinality": 2134,
+    "strategy": "MED_CARD"
+  },
+  {
+    "column": "C1",
+    "approx_cardinality": 1513,
+    "strategy": "MED_CARD"
+  },
+  {
+    "column": "C8",
+    "approx_cardinality": 657,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C2",
+    "approx_cardinality": 564,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C5",
+    "approx_cardinality": 305,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C25",
+    "approx_cardinality": 108,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C14",
+    "approx_cardinality": 28,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C6",
+    "approx_cardinality": 24,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C22",
+    "approx_cardinality": 18,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C23",
+    "approx_cardinality": 15,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C17",
+    "approx_cardinality": 10,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C20",
+    "approx_cardinality": 4,
+    "strategy": "LOW_CARD"
+  },
+  {
+    "column": "C9",
+    "approx_cardinality": 3,
+    "strategy": "LOW_CARD"
+  }
+]

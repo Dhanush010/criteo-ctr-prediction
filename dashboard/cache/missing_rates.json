@@ -1,0 +1,162 @@
+{
+  "integer": [
+    {
+      "column": "I1",
+      "missing_rate": 0.45360550011794126
+    },
+    {
+      "column": "I2",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "I3",
+      "missing_rate": 0.2146447330759095
+    },
+    {
+      "column": "I4",
+      "missing_rate": 0.2167808736082239
+    },
+    {
+      "column": "I5",
+      "missing_rate": 0.02580936028849699
+    },
+    {
+      "column": "I6",
+      "missing_rate": 0.2236516144623446
+    },
+    {
+      "column": "I7",
+      "missing_rate": 0.04325565687739325
+    },
+    {
+      "column": "I8",
+      "missing_rate": 0.000496786507040252
+    },
+    {
+      "column": "I9",
+      "missing_rate": 0.04325565687739325
+    },
+    {
+      "column": "I10",
+      "missing_rate": 0.45360550011794126
+    },
+    {
+      "column": "I11",
+      "missing_rate": 0.04325565687739325
+    },
+    {
+      "column": "I12",
+      "missing_rate": 0.7650780965709951
+    },
+    {
+      "column": "I13",
+      "missing_rate": 0.2167808736082239
+    }
+  ],
+  "categorical": [
+    {
+      "column": "C1",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C2",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C3",
+      "missing_rate": 0.03401945920579559
+    },
+    {
+      "column": "C4",
+      "missing_rate": 0.03401945920579559
+    },
+    {
+      "column": "C5",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C6",
+      "missing_rate": 0.12086715586747011
+    },
+    {
+      "column": "C7",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C8",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C9",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C10",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C11",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C12",
+      "missing_rate": 0.03401945920579559
+    },
+    {
+      "column": "C13",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C14",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C15",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C16",
+      "missing_rate": 0.03401945920579559
+    },
+    {
+      "column": "C17",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C18",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C19",
+      "missing_rate": 0.4400651500829494
+    },
+    {
+      "column": "C20",
+      "missing_rate": 0.4400651500829494
+    },
+    {
+      "column": "C21",
+      "missing_rate": 0.03401945920579559
+    },
+    {
+      "column": "C22",
+      "missing_rate": 0.7625349588990044
+    },
+    {
+      "column": "C23",
+      "missing_rate": 0.0
+    },
+    {
+      "column": "C24",
+      "missing_rate": 0.03401945920579559
+    },
+    {
+      "column": "C25",
+      "missing_rate": 0.4400651500829494
+    },
+    {
+      "column": "C26",
+      "missing_rate": 0.4400651500829494
+    }
+  ]
+}

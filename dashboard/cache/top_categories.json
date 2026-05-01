@@ -1,0 +1,308 @@
+{
+  "C3": [
+    {
+      "category": "__MISSING__",
+      "count": 31136,
+      "click_rate": 0.2902428057553957
+    },
+    {
+      "category": "d032c263",
+      "count": 23048,
+      "click_rate": 0.168127386324193
+    },
+    {
+      "category": "02cf9876",
+      "count": 9833,
+      "click_rate": 0.13891996338858945
+    },
+    {
+      "category": "aa8c1539",
+      "count": 9088,
+      "click_rate": 0.15933098591549297
+    },
+    {
+      "category": "9143c832",
+      "count": 8959,
+      "click_rate": 0.1768054470364996
+    },
+    {
+      "category": "77f2f2e5",
+      "count": 8052,
+      "click_rate": 0.13636363636363635
+    },
+    {
+      "category": "b00d1501",
+      "count": 7628,
+      "click_rate": 0.10068169900367069
+    },
+    {
+      "category": "b009d929",
+      "count": 7125,
+      "click_rate": 0.3616842105263158
+    },
+    {
+      "category": "b1ecc6c4",
+      "count": 7064,
+      "click_rate": 0.47197055492638734
+    },
+    {
+      "category": "6f67f7e5",
+      "count": 6681,
+      "click_rate": 0.1233348301152522
+    },
+    {
+      "category": "74e1a23a",
+      "count": 6623,
+      "click_rate": 0.07171976445719462
+    },
+    {
+      "category": "7da86e4b",
+      "count": 6349,
+      "click_rate": 0.19703890376437233
+    },
+    {
+      "category": "4470baf4",
+      "count": 5414,
+      "click_rate": 0.16715921684521612
+    },
+    {
+      "category": "2cbec47f",
+      "count": 4749,
+      "click_rate": 0.3661823541798273
+    },
+    {
+      "category": "5037b88e",
+      "count": 4307,
+      "click_rate": 0.2742047829115394
+    },
+    {
+      "category": "ad4b77ff",
+      "count": 3643,
+      "click_rate": 0.1424650013724952
+    },
+    {
+      "category": "c86b2d8d",
+      "count": 3298,
+      "click_rate": 0.2495451788963008
+    },
+    {
+      "category": "08de7b18",
+      "count": 3160,
+      "click_rate": 0.16139240506329114
+    },
+    {
+      "category": "42db3232",
+      "count": 3138,
+      "click_rate": 0.17431485022307203
+    },
+    {
+      "category": "9b792af9",
+      "count": 3056,
+      "click_rate": 0.3393324607329843
+    }
+  ],
+  "C12": [
+    {
+      "category": "__MISSING__",
+      "count": 31136,
+      "click_rate": 0.2902428057553957
+    },
+    {
+      "category": "dfbb09fb",
+      "count": 23048,
+      "click_rate": 0.168127386324193
+    },
+    {
+      "category": "6aaba33c",
+      "count": 19643,
+      "click_rate": 0.24181642315328616
+    },
+    {
+      "category": "8fe001f4",
+      "count": 9833,
+      "click_rate": 0.13891996338858945
+    },
+    {
+      "category": "d8c29807",
+      "count": 9088,
+      "click_rate": 0.15933098591549297
+    },
+    {
+      "category": "ae1bb660",
+      "count": 8959,
+      "click_rate": 0.1768054470364996
+    },
+    {
+      "category": "9f32b866",
+      "count": 8052,
+      "click_rate": 0.13636363636363635
+    },
+    {
+      "category": "e0d76380",
+      "count": 7628,
+      "click_rate": 0.10068169900367069
+    },
+    {
+      "category": "3563ab62",
+      "count": 7125,
+      "click_rate": 0.3616842105263158
+    },
+    {
+      "category": "2436ff75",
+      "count": 7064,
+      "click_rate": 0.47197055492638734
+    },
+    {
+      "category": "623049e6",
+      "count": 6681,
+      "click_rate": 0.1233348301152522
+    },
+    {
+      "category": "fb8fab62",
+      "count": 6623,
+      "click_rate": 0.07171976445719462
+    },
+    {
+      "category": "ed397d6b",
+      "count": 6349,
+      "click_rate": 0.19703890376437233
+    },
+    {
+      "category": "bb669e25",
+      "count": 5414,
+      "click_rate": 0.16715921684521612
+    },
+    {
+      "category": "21a23bfe",
+      "count": 4749,
+      "click_rate": 0.3661823541798273
+    },
+    {
+      "category": "680d7261",
+      "count": 4307,
+      "click_rate": 0.2742047829115394
+    },
+    {
+      "category": "a2f4e8b5",
+      "count": 3643,
+      "click_rate": 0.1424650013724952
+    },
+    {
+      "category": "1ca7a526",
+      "count": 3298,
+      "click_rate": 0.2495451788963008
+    },
+    {
+      "category": "c5011072",
+      "count": 3160,
+      "click_rate": 0.16139240506329114
+    },
+    {
+      "category": "c9669737",
+      "count": 3138,
+      "click_rate": 0.17431485022307203
+    }
+  ],
+  "C21": [
+    {
+      "category": "__MISSING__",
+      "count": 31136,
+      "click_rate": 0.2902428057553957
+    },
+    {
+      "category": "0014c32a",
+      "count": 23048,
+      "click_rate": 0.168127386324193
+    },
+    {
+      "category": "723b4dfd",
+      "count": 19643,
+      "click_rate": 0.24181642315328616
+    },
+    {
+      "category": "e587c466",
+      "count": 9833,
+      "click_rate": 0.13891996338858945
+    },
+    {
+      "category": "5f957280",
+      "count": 9088,
+      "click_rate": 0.15933098591549297
+    },
+    {
+      "category": "0429f84b",
+      "count": 8959,
+      "click_rate": 0.1768054470364996
+    },
+    {
+      "category": "dfcfc3fa",
+      "count": 8052,
+      "click_rate": 0.13636363636363635
+    },
+    {
+      "category": "f3ddd519",
+      "count": 7759,
+      "click_rate": 0.37530609614641064
+    },
+    {
+      "category": "73d06dde",
+      "count": 7628,
+      "click_rate": 0.10068169900367069
+    },
+    {
+      "category": "2754aaf1",
+      "count": 7125,
+      "click_rate": 0.3616842105263158
+    },
+    {
+      "category": "4f1aa25f",
+      "count": 7064,
+      "click_rate": 0.47197055492638734
+    },
+    {
+      "category": "60f6221e",
+      "count": 6681,
+      "click_rate": 0.1233348301152522
+    },
+    {
+      "category": "99c09e97",
+      "count": 6623,
+      "click_rate": 0.07171976445719462
+    },
+    {
+      "category": "deaf6b52",
+      "count": 6349,
+      "click_rate": 0.19703890376437233
+    },
+    {
+      "category": "2b796e4a",
+      "count": 5414,
+      "click_rate": 0.16715921684521612
+    },
+    {
+      "category": "21c9516a",
+      "count": 4792,
+      "click_rate": 0.1934474123539232
+    },
+    {
+      "category": "c2a93b37",
+      "count": 4749,
+      "click_rate": 0.3661823541798273
+    },
+    {
+      "category": "e049c839",
+      "count": 4307,
+      "click_rate": 0.2742047829115394
+    },
+    {
+      "category": "d4703ebd",
+      "count": 3643,
+      "click_rate": 0.1424650013724952
+    },
+    {
+      "category": "eb0fc6f8",
+      "count": 3298,
+      "click_rate": 0.2495451788963008
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Python environments
+venv/
+.venv/
+env/
+.env
+
+# Large datasets and generated Spark data
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+_SUCCESS
+
+# Model artifacts are generated locally and can be large
+outputs/models/
+
+# Keep reports, JSON metrics, and figures in outputs/
+!outputs/
+!outputs/*.md
+!outputs/*.json
+!outputs/figures/
+!outputs/figures/*.png
+
+# Python cache and notebooks
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Local logs and temp files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Streamlit runtime cache/noise
+.streamlit/secrets.toml
+dashboard/**/__pycache__/

@@ -1,0 +1,37 @@
+[
+  {
+    "day_bucket":1,
+    "impressions":6548660,
+    "ctr":0.2485363418
+  },
+  {
+    "day_bucket":2,
+    "impressions":6548660,
+    "ctr":0.2566621263
+  },
+  {
+    "day_bucket":3,
+    "impressions":6548660,
+    "ctr":0.2550760003
+  },
+  {
+    "day_bucket":4,
+    "impressions":6548660,
+    "ctr":0.253466358
+  },
+  {
+    "day_bucket":5,
+    "impressions":6548659,
+    "ctr":0.2631865547
+  },
+  {
+    "day_bucket":6,
+    "impressions":6548659,
+    "ctr":0.2569461931
+  },
+  {
+    "day_bucket":7,
+    "impressions":6548659,
+    "ctr":0.2596901137
+  }
+]
